@@ -1,6 +1,12 @@
 import tensorflow as tf
 import matplotlib.pyplot as plt 
 import numpy as np
+from tensorflow.keras.layers import Conv2D, Input, Dense, MaxPool2D, BatchNormalization, GlobalAvgPool2D
+
+#three aproaches to build deeo learning model
+#1 tf.keras.Sequential
+#2 functional aproach : function that returns 0 model
+#3 tensorflow.keras.medel : inherit from this clas
 
 def display_some_examples(example,lables):
     plt.figure(figsize=(10,10))
