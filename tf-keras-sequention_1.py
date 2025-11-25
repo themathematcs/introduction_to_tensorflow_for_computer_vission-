@@ -52,5 +52,7 @@ if __name__ == '__main__':
     x_test = np.expand_dims(x_test, axis=-1)
 
     model.compile(optimizer='adam', loss='crossentropy', metrics='accuracy')
-
-    
+    #model training 
+    medel.fit(x_train, y_train, batch_size=64, epochs=3, validation_split = 0.2)
+    #EVALUATION ON THE set
+    model.evaluate(x_train,y_train,batch_size=64)
